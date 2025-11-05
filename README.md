@@ -19,10 +19,12 @@ Each project reflects my growth as a developer — from simple static pages to i
 
 ## 💻 Featured Projects
 
-### 🌦️ [Weather App](./weather-app)
+### 🌦️ [Weather App](https://github.com/sumit-dhivar/weather-app)
 A simple web application that fetches real-time weather data using the OpenWeather API.  
 **Tech Stack:** HTML, CSS, JavaScript  
-🔗 [Live Demo](https://yourusername.github.io/weather-app)
+🔗 [Live Demo](https://github.com/sumit-dhivar/weather-app)
+
+*(More projects coming soon...)*  
 
 ---
 
